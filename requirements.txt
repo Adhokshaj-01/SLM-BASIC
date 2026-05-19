@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+sentencepiece
+tiktoken
+numpy
+pandas
+matplotlib
+tqdm
+jupyter
